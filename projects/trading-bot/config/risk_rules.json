@@ -1,0 +1,41 @@
+{
+  "account": {
+    "initial_capital": 950,
+    "currency": "USD",
+    "max_drawdown_percent": 15,
+    "daily_loss_limit_percent": 5
+  },
+  "position_sizing": {
+    "default_risk_per_trade": 0.02,
+    "max_position_size_percent": 0.20,
+    "min_position_size_usd": 20,
+    "max_concurrent_positions": 8
+  },
+  "stop_loss": {
+    "always_required": true,
+    "min_percent": 0.01,
+    "max_percent": 0.05,
+    "trailing_stop_activation": 0.03,
+    "trailing_stop_distance": 0.015
+  },
+  "exposure": {
+    "max_capital_deployed": 0.50,
+    "max_crypto_allocation": 0.60,
+    "max_single_asset_allocation": 0.20,
+    "reserve_cash_percent": 0.50
+  },
+  "trading_hours": {
+    "crypto": "24/7",
+    "stocks": {
+      "market_hours_only": true,
+      "premarket": false,
+      "afterhours": false
+    }
+  },
+  "emergency": {
+    "kill_switch_drawdown": 0.20,
+    "kill_switch_daily_loss": 0.10,
+    "pause_on_consecutive_losses": 5,
+    "pause_duration_hours": 24
+  }
+}

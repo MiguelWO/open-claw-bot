@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "skills": {
+    "capability-evolver": {
+      "version": "1.0.37",
+      "installedAt": 1770123945186
+    },
+    "summarize": {
+      "version": "1.0.0",
+      "installedAt": 1770129974953
+    },
+    "proactive-agent": {
+      "version": "1.2.4",
+      "installedAt": 1770129987851
+    },
+    "research": {
+      "version": "1.0.1",
+      "installedAt": 1770130007573
+    },
+    "secops-by-joes": {
+      "version": "1.0.0",
+      "installedAt": 1770131810422
+    },
+    "treelisty-openclaw-skill": {
+      "version": "1.0.0",
+      "installedAt": 1770131871808
+    },
+    "deep-research": {
+      "version": "1.0.1",
+      "installedAt": 1770131881147
+    },
+    "mcporter": {
+      "version": "1.0.0",
+      "installedAt": 1770131890549
+    },
+    "yahoo-finance": {
+      "version": "1.0.0",
+      "installedAt": 1770131904356
+    },
+    "stock-analysis": {
+      "version": "6.2.0",
+      "installedAt": 1770131915774
+    },
+    "hn": {
+      "version": "1.0.0",
+      "installedAt": 1770131923700
+    }
+  }
+}
